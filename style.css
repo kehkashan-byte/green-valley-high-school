@@ -1,0 +1,180 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  /* background-color: gray; */
+}
+
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: #f4f2f245;
+  color: #c5c3c3;
+  line-height: 1.6;
+}
+
+header {
+  background-color: #004d40;
+  color: rgba(255, 255, 255, 0.205);
+  text-align: center;
+  padding: 1rem 1rem;
+}
+.colour {
+  color: aliceblue;
+}
+.class {
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+}
+
+.logo {
+  width: 80px;
+  border-radius: 50%;
+  margin-bottom: 0.5rem;
+}
+
+
+.box{
+  background-color: #004d40;
+  border: 1px solid black;
+  border-radius: 5px;
+  width: 550px;
+  margin-left: 28%;
+  margin-top: 4px;
+  color: white;
+  
+}
+nav {
+ margin-top: 0.5rem;
+}
+
+nav a {
+  color: white;
+  text-decoration: none;
+  margin: 0 1rem;
+  font-weight: 600;
+  transition: color 0.3s;
+  
+}
+
+nav a:hover,
+nav a.active {
+  color: #40b9ad;
+}
+
+.hero {
+  position: relative;
+  text-align: center;
+  color: rgba(255, 255, 255, 0.208);
+  background-color:  #686b6b2f;
+  
+}
+.class{
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 12px;
+}
+
+.hero-img {
+  width: 100%;  height: 60vh;
+  object-fit: cover;
+  filter: brightness(70%);
+  
+}
+
+.hero-text {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: rgba(0, 161, 91, 0.7);
+  padding: 1rem 2rem;
+  border-radius: 10px;
+}
+
+section {
+  padding: 3rem 1rem;
+  text-align: center;
+}
+h1 {
+  color: black;
+}
+h2 {
+  color: rgb(242, 238, 238);
+  margin-bottom: 1.5rem;
+}
+.title {
+  color: black;
+}
+.heading {
+  color: black;
+}
+.short {
+  color: azure;
+}
+p {
+  color: rgb(20, 17, 17);
+}
+.school{ 
+background-color: rgba(250, 250, 252, 0.295);
+box-shadow: 2px;
+
+}
+
+.facility-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 1.5rem;
+
+ margin-top: 2rem;
+}
+
+.facility-card {
+  background: rgb(247, 244, 244);
+  border-radius: 10px;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+  padding: 1rem;
+}
+
+.facility-card img {
+  width: 100%;
+  border-radius: 10px;
+  height: 160px;
+  object-fit: cover;
+  margin-bottom: 0.8rem;
+}
+
+.facility-card h3 {
+  color: #00796b;
+}
+
+footer {
+  background: #3b998b34; 
+  color: black;
+  margin-top: 100px;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  header h1 {
+    font-size: 1.8rem;
+  }
+
+  nav a {
+    display: block;
+    margin: 0.5rem 0;
+  }
+
+  .hero-text {
+    width: 90%;
+    font-size: 0.9rem;
+  }
+}
+
+
+  color: white;
+  text-align: center;
+  padding: 1rem;
+  font-size: 0.9rem;
